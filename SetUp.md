@@ -19,3 +19,5 @@ pip install selenium
 pip install --upgrade robotframework
 
 run code  :: robot -d results \Tests\Google\GoogleSearch.robot
+
+run with env : robot -d results -v env:prod F:\Python\RobotFrameworkDemo\Tests\eBay\Adv3Search.robot
